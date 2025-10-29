@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Zonas on Mi sitio Hugo Jose</title>
+    <link>http://localhost:1313/tags/zonas/</link>
+    <description>Recent content in Zonas on Mi sitio Hugo Jose</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 29 Oct 2025 21:55:35 +0100</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/zonas/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Zonas Importantes</title>
+      <link>http://localhost:1313/biodiversidad/zonasimportantes/</link>
+      <pubDate>Wed, 29 Oct 2025 21:55:35 +0100</pubDate>
+      <guid>http://localhost:1313/biodiversidad/zonasimportantes/</guid>
+      <description>&lt;h1 id=&#34;zonas-importantes-de-la-region-de-sinnoh&#34;&gt;Zonas importantes de la region de Sinnoh&lt;/h1&gt;&#xA;&lt;p&gt;La region de &lt;strong&gt;Sinnoh&lt;/strong&gt; es conocida por su geografia variada y sus paisajes imponentes: montanas nevadas, lagos misticos y ciudades con historia.&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;h2 id=&#34;1-los-tres-lagos-verdad-voluntad-y-sabiduria&#34;&gt;1. Los tres lagos: Verdad, Voluntad y Sabiduria&lt;/h2&gt;&#xA;&lt;p&gt;NUestra region alberga tres lagos sagrados que guardan una profunda conexion con la mitologia del mundo Pokemon.&lt;br&gt;&#xA;Cada uno es el hogar de un espiritu legendario que representa un valor fundamental.&lt;/p&gt;&#xA;&lt;h3 id=&#34;lago-veraz&#34;&gt;Lago Veraz&lt;/h3&gt;&#xA;&lt;p&gt;Ubicado al suroeste de Pueblo Hojaverde, este lago es el hogar de Mesprit, el espiritu de la emocion.&lt;br&gt;&#xA;Su entorno sereno y lleno de vegetacion es uno de los primeros lugares que debes visitar&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

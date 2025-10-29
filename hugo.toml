@@ -1,0 +1,55 @@
+baseURL = 'https://example.org/'
+languageCode = 'en-us'
+title = 'Mi sitio Hugo Jose'
+theme = 'm10c' 
+
+[pagination]
+  pagerSize = 8
+
+[menu]
+  [[menu.main]]
+    identifier = "home"
+    name = "Volver"
+    url = "/"
+    weight = 1
+  [[menu.main]]
+    identifier = "tags"
+    name = "Entrenadores"
+    url = "/entrenadores/"
+    weight = 2
+  [[menu.main]]
+    identifier = "Biodiversidad"
+    name = "Biodiversidad"
+    url = "/biodiversidad/"
+    weight = 3
+  [[menu.main]]
+    identifier = "Legendas"
+    name = "Legendas"
+    url = "/legendarios/"
+    weight = 3
+
+[params]
+  customCSS = ["./css/custom.css"]
+  avatar = "https://icon-library.com/images/pokemon-icon-png/pokemon-icon-png-0.jpg"
+  author = "Jose Conde"
+  description = "Pagina (no) Oficial de la region de Sinnoh"
+  menu_item_separator = " - "
+  [[params.social]]
+    icon = "brand-instagram"
+    name = "Instagram"
+    url = "https://www.instagram.com/pokemon/"
+  [[params.social]]
+    icon = "brand-x"
+    name = "X"
+    url = "https://x.com/pokemon"
+  [[params.social]]
+    icon = "brand-youtube"
+    name = "Youtube"
+    url = "https://www.youtube.com/@pokemon"
+
+[params.style]
+    darkestColor = "#030843ff"
+    darkColor = "#032558ff"
+    lightColor = "#d6d6d6"
+    lightestColor = "#d3d3d3"
+    primaryColor = "#ffffff"

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tags on Mi sitio Hugo Jose</title>
+    <link>http://localhost:1313/tags/</link>
+    <description>Recent content in Tags on Mi sitio Hugo Jose</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 29 Oct 2025 22:25:00 +0100</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Legendario</title>
+      <link>http://localhost:1313/tags/legendario/</link>
+      <pubDate>Wed, 29 Oct 2025 22:25:00 +0100</pubDate>
+      <guid>http://localhost:1313/tags/legendario/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Pokemon</title>
+      <link>http://localhost:1313/tags/pokemon/</link>
+      <pubDate>Wed, 29 Oct 2025 22:25:00 +0100</pubDate>
+      <guid>http://localhost:1313/tags/pokemon/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Bio</title>
+      <link>http://localhost:1313/tags/bio/</link>
+      <pubDate>Wed, 29 Oct 2025 21:55:35 +0100</pubDate>
+      <guid>http://localhost:1313/tags/bio/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Combates</title>
+      <link>http://localhost:1313/tags/combates/</link>
+      <pubDate>Wed, 29 Oct 2025 18:10:53 +0100</pubDate>
+      <guid>http://localhost:1313/tags/combates/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Podria Interesarte</title>
+      <link>http://localhost:1313/tags/podria-interesarte/</link>
+      <pubDate>Wed, 29 Oct 2025 17:01:13 +0100</pubDate>
+      <guid>http://localhost:1313/tags/podria-interesarte/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Pokémon</title>
+      <link>http://localhost:1313/tags/pok%C3%A9mon/</link>
+      <pubDate>Wed, 29 Oct 2025 17:01:13 +0100</pubDate>
+      <guid>http://localhost:1313/tags/pok%C3%A9mon/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>

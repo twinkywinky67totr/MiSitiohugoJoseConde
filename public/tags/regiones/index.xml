@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Regiones on Mi sitio Hugo Jose</title>
+    <link>http://localhost:1313/tags/regiones/</link>
+    <description>Recent content in Regiones on Mi sitio Hugo Jose</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 29 Oct 2025 17:01:13 +0100</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/regiones/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Pokémon de la región de Sinnoh</title>
+      <link>http://localhost:1313/biodiversidad/pokemon/</link>
+      <pubDate>Wed, 29 Oct 2025 17:01:13 +0100</pubDate>
+      <guid>http://localhost:1313/biodiversidad/pokemon/</guid>
+      <description>&lt;h1 id=&#34;pokémon-de-la-región-de-sinnoh&#34;&gt;Pokémon de la región de Sinnoh&lt;/h1&gt;&#xA;&lt;p&gt;La región de &lt;strong&gt;Sinnoh&lt;/strong&gt;, introducida en la &lt;strong&gt;cuarta generación&lt;/strong&gt; (&lt;em&gt;Pokémon Diamante, Perla y Platino&lt;/em&gt;), es una de las más queridas por los entrenadores.&lt;br&gt;&#xA;Su geografía montañosa, sus lagos y su mitología hacen de ella una región llena de historia y desafíos.&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;h2 id=&#34;pokémon-iniciales-de-sinnoh&#34;&gt;Pokémon iniciales de Sinnoh&lt;/h2&gt;&#xA;&lt;p&gt;Todo entrenador comienza su aventura con uno de los tres Pokémon iniciales de Sinnoh. Cada uno representa un tipo elemental, ¡ Estos son los emblemas de nuestra region!.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Entrenadores on Mi sitio Hugo Jose</title>
+    <link>http://localhost:1313/entrenadores/</link>
+    <description>Recent content in Entrenadores on Mi sitio Hugo Jose</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 29 Oct 2025 18:10:53 +0100</lastBuildDate>
+    <atom:link href="http://localhost:1313/entrenadores/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Alto Mando</title>
+      <link>http://localhost:1313/entrenadores/altomando/</link>
+      <pubDate>Wed, 29 Oct 2025 18:10:53 +0100</pubDate>
+      <guid>http://localhost:1313/entrenadores/altomando/</guid>
+      <description>&lt;h1 id=&#34;alto-mando-de-la-region-de-sinnoh&#34;&gt;Alto Mando de la region de Sinnoh&lt;/h1&gt;&#xA;&lt;p&gt;El &lt;strong&gt;Alto Mando&lt;/strong&gt; es el grupo de cuatro entrenadores de elite que debes enfrentar antes de desafiar al Campeon en la Liga Pokemon de Sinnoh.&lt;br&gt;&#xA;Cada miembro es especialista en un tipo y ofrece un desafio unico.&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;h2 id=&#34;1-aaron--especialista-en-bicho&#34;&gt;1. Aaron – Especialista en Bicho&lt;/h2&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://localhost:1313/images/bicho.png&#34; alt=&#34;Aaron&#34;&gt;&lt;br&gt;&#xA;&lt;strong&gt;Equipo&lt;/strong&gt;&lt;br&gt;&#xA;&lt;img src=&#34;https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/214.png&#34; alt=&#34;Heracross&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;Aaron utiliza estrategias rapidas y ataques combinados de tipo Bicho. Su estilo se basa en la velocidad y la precision.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lideres De Gimnasio</title>
+      <link>http://localhost:1313/entrenadores/lideres/</link>
+      <pubDate>Thu, 23 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/entrenadores/lideres/</guid>
+      <description>&lt;h1 id=&#34;lideres-de-gimnasio-de-la-region-de-sinnoh&#34;&gt;Lideres de Gimnasio de la region de Sinnoh&lt;/h1&gt;&#xA;&lt;p&gt;En la region de Sinnoh hay ocho lideres de gimnasio, cada uno con su propio estilo y tipo de combate.&lt;br&gt;&#xA;Superar a todos ellos es el primer paso para llegar a la Liga Pokemon.&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;h2 id=&#34;1-roark--gimnasio-de-ciudad-pirita&#34;&gt;1. Roark – Gimnasio de Ciudad Pirita&lt;/h2&gt;&#xA;&lt;p&gt;&lt;strong&gt;Tipo:&lt;/strong&gt; Roca&lt;br&gt;&#xA;&lt;img src=&#34;https://static.wikia.nocookie.net/espokemon/images/3/3f/Roco.png&#34; alt=&#34;Roark&#34;&gt;&lt;br&gt;&#xA;Su Pokemon principal: &lt;strong&gt;Cranidos&lt;/strong&gt;&lt;br&gt;&#xA;&lt;img src=&#34;https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/408.png&#34; alt=&#34;Cranidos&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;Roark es un lider orgulloso de su conocimiento sobre los minerales y las formaciones rocosas.&lt;br&gt;&#xA;Su equipo se centra en la ofensiva de su Cranidos y la resistencia de su Onix y geodude.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

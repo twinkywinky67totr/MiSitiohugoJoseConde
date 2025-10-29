@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Podria Interesarte on Mi sitio Hugo Jose</title>
+    <link>http://localhost:1313/tags/podria-interesarte/</link>
+    <description>Recent content in Podria Interesarte on Mi sitio Hugo Jose</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 29 Oct 2025 17:01:13 +0100</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/podria-interesarte/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Pokémon de la región de Sinnoh</title>
+      <link>http://localhost:1313/biodiversidad/pokemon/</link>
+      <pubDate>Wed, 29 Oct 2025 17:01:13 +0100</pubDate>
+      <guid>http://localhost:1313/biodiversidad/pokemon/</guid>
+      <description>&lt;h1 id=&#34;pokémon-de-la-región-de-sinnoh&#34;&gt;Pokémon de la región de Sinnoh&lt;/h1&gt;&#xA;&lt;p&gt;La región de &lt;strong&gt;Sinnoh&lt;/strong&gt;, es una de las más queridas por los entrenadores del mundo Pokemon.&lt;br&gt;&#xA;Su geografía montañosa, sus lagos, su mitología, y su biodiversidad hacen de ella una región llena de historia y desafíos.&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;h2 id=&#34;pokémon-iniciales-de-sinnoh&#34;&gt;Pokémon iniciales de Sinnoh&lt;/h2&gt;&#xA;&lt;p&gt;Todo entrenador comienza su aventura con uno de los tres Pokémon iniciales de Sinnoh. Cada uno representa un tipo elemental, ¡Estos son los emblemas de nuestra region!.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lideres De Gimnasio</title>
+      <link>http://localhost:1313/entrenadores/lideres/</link>
+      <pubDate>Thu, 23 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/entrenadores/lideres/</guid>
+      <description>&lt;h1 id=&#34;lideres-de-gimnasio-de-la-region-de-sinnoh&#34;&gt;Lideres de Gimnasio de la region de Sinnoh&lt;/h1&gt;&#xA;&lt;p&gt;En la region de Sinnoh hay ocho lideres de gimnasio, cada uno con su propio estilo y tipo de combate.&lt;br&gt;&#xA;Superar a todos ellos es el primer paso para llegar a la Liga Pokemon.&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;h2 id=&#34;1-roark--gimnasio-de-ciudad-pirita&#34;&gt;1. Roark – Gimnasio de Ciudad Pirita&lt;/h2&gt;&#xA;&lt;p&gt;&lt;strong&gt;Tipo:&lt;/strong&gt; Roca&lt;br&gt;&#xA;&lt;img src=&#34;https://static.wikia.nocookie.net/espokemon/images/3/3f/Roco.png&#34; alt=&#34;Roark&#34;&gt;&lt;br&gt;&#xA;Su Pokemon principal: &lt;strong&gt;Cranidos&lt;/strong&gt;&lt;br&gt;&#xA;&lt;img src=&#34;https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/408.png&#34; alt=&#34;Cranidos&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;Roark es un lider orgulloso de su conocimiento sobre los minerales y las formaciones rocosas.&lt;br&gt;&#xA;Su equipo se centra en la ofensiva de su Cranidos y la resistencia de su Onix y geodude.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

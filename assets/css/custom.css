@@ -1,0 +1,17 @@
+.tag.Podria_interesarte {
+  background: linear-gradient(90deg, #ff007f, #ff3c3c);
+  color: white;
+  padding: 4px 10px;
+  border-radius: 15px;
+  font-weight: bold;
+  font-size: 0.9em;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  display: inline-block;
+  box-shadow: 0 2px 6px rgba(255, 0, 90, 0.3);
+  transition: transform 0.2s ease-in-out;
+}
+
+.tag.Podria_interesarte:hover {
+  transform: scale(1.1);
+}

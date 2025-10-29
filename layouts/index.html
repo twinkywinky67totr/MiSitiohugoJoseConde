@@ -1,0 +1,21 @@
+{{ define "main" }}
+    <h1>{{ .Title }}</h1>
+    <article>
+        {{ .Content }}
+    </article>
+    {{ $posts := where .Site.RegularPages "Params.tags" "intersect" (slice "Podria interesarte") }}
+    {{ range $posts }}
+    <article>
+        <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+        <p><small>Sección: {{ .Section }}</small></p>
+
+        {{ with .Params.tags }}
+        <div class="posts-list-item-tags">
+            {{ range . }}
+                <span class="tag {{ . }}">{{ . }}</span>
+            {{ end }}
+        </div>
+        {{ end }}
+    </article>
+    {{ end }}
+{{ end }}
